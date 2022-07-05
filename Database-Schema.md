@@ -1,5 +1,4 @@
-![dbschema](https://user-images.githubusercontent.com/73143747/177429492-bbeb2cdc-7f8e-4e73-a71f-ec5c1d16a066.png)
-
+![dbschema](https://user-images.githubusercontent.com/73143747/177434380-46899bae-6bbd-43df-8786-fe506b0b0b5f.png)
 
 ##  `users`
 
@@ -21,7 +20,7 @@
 | description | textarea | not null | 
 | category | string(100) | not null | 
 | price | float | not null | 
-| img_one | string(2000) | not null | 
+| img_one | string(2000) |
 | img_two | string(2000) |
 | img_three | string(2000) | 
 | img_four | string(2000) |
@@ -51,6 +50,7 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null, foreign key |
 | product_id | integer | not null, foreign key |
+| num_of_product | int |
 | instructions | string(200) | null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
