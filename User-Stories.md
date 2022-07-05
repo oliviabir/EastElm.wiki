@@ -49,6 +49,17 @@
   order history page so that my order is removed from the East Elm database if 
   I no longer want the products ordered
 
-
+# Listings
+* [CREATE] - As a logged in user I can add my own products to the database of 
+  products displayed on the site so that I can sell products I own to make 
+  money
+* [READ] - As a user I can view the product listings of other users that have 
+  been added to the site so that I have a wider variety of products to choose 
+  from
+* [UPDATE] - As a logged in user I can edit my own product listings to change 
+  the prices, descriptions or photos so that I am accurately representing my 
+  product
+* [DELETE] - As a logged in user I can delete my own product from the site so 
+  that it is not for sale if I am no longer interested in selling
 
 
