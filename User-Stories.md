@@ -31,24 +31,24 @@
   by clicking a delete button next to my review so that reviews I no longer 
   want accessible by other users are no longer on the site
 
-# Order History
-* [CREATE] - As a logged in user an entry is created in my order history when 
-  I checkout my shopping cart so that I can access the info of an order I have 
-  placed and make changes
-* [READ] - As a logged in user I can navigate to my order history via a link 
-  in the navbar so that I can view orders that I have placed on the site
+# Orders
+* [CREATE] - As a logged in user I can add products to my shopping cart and 
+  checkout the products in my cart which creates an entry in my order history 
+  when I checkout my shopping cart so that I can access the info of an order I 
+  have placed and make changes
+* [READ] - As a logged in user I can view the items I have placed in my 
+  shopping cart by clicking on the cart in the corner of the screen or once an 
+  order has been placed I can view the order in my order history tab so that I 
+  am able to see which items I am currently interested in or which items I've 
+  placed an order for
 * [UPDATE] - As a logged in user I can add, edit and delete special order 
   instructions on an order so that my preferences on packaging, shipping and 
   delivery are up to date and accessible by East Elm
-* [DELETE] - As a logged in user I can cancel my order via a cancel button 
-  available on the order history page so that my order is removed from the 
-  East Elm database if I no longer want the products ordered
+* [DELETE] - As a logged in user I can remove products from my cart if I am no 
+  longer interested or cancel my order via a cancel button available on the 
+  order history page so that my order is removed from the East Elm database if 
+  I no longer want the products ordered
 
-# Shopping Cart
-* As a logged in user I can add products to my shopping cart so that I can 
-  purchase products I am interested in
-* As a logged in user I can remove products from my shopping cart so I do not 
-  order products I am no longer interested in
-* As a logged in user I can checkout my shopping cart to create an order in my 
-  order history so that I can purchase products I am interested in
+
+
 
