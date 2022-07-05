@@ -14,7 +14,7 @@
 # Single Product Page
 ![Product Page](https://user-images.githubusercontent.com/73143747/177420528-e70cf5a0-6c39-41e6-b648-bd3d16d5d659.png)
 
-## Reviews
+# Reviews
 ![Reviews](https://user-images.githubusercontent.com/73143747/177420842-16c6ace1-86ca-4e30-ae5f-8f88750b253a.png)
 
 # Shopping Cart
