@@ -26,3 +26,7 @@
 * Logged in users can add products to their shopping cart
 * Logged in users can remove products from their shopping cart
 * Logged in users can checkout their shopping cart creating an order
+
+# Bonus
+* Search - All users can search for specific products
+* Add Products - Logged in users can add their own products for sale on the site
