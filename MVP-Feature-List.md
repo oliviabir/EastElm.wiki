@@ -8,8 +8,12 @@
 * Logged in users can access and view their order history
 * Logged out users can view products and read reviews
 
-# 2. Order History
-* Upon checkout of a shopping cart an entry in a users order history is created
+# 2. Orders
+* Logged in users can add products to their shopping cart
+* Logged in users can remove products from their shopping cart
+* Logged in users can checkout their shopping cart creating an order
+* Upon checkout of a shopping cart an entry in a users order history is 
+  created
 * Logged in users are able to view their order history through a link in the 
   navbar
 * Logged in users can update their order in their order history page (alter 
@@ -22,11 +26,12 @@
 * Logged in users can edit their own reviews
 * Logged in users can delete their own reviews
 
-# 4. Shopping Cart
-* Logged in users can add products to their shopping cart
-* Logged in users can remove products from their shopping cart
-* Logged in users can checkout their shopping cart creating an order
+# 4. Listings
+* Logged in users can add their own products to the database of products 
+  displayed on the site
+* All users can view the products added by other users on the site
+* Logged in users can edit their own product listings to change prices, 
+  description or photos
+* Logged in users can delete their own product listings from the site
 
-# Bonus
-* Search - All users can search for specific products
-* Add Products - Logged in users can add their own products for sale on the site
+
